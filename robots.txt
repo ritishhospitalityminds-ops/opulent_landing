@@ -1,0 +1,7 @@
+User-Agent: *
+Disallow: 
+Sitemap:https://www.peninsularedpine.in/sitemap.xml 
+
+
+
+
