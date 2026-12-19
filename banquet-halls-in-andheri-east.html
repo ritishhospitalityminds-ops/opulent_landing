@@ -36,6 +36,39 @@
   <link rel="preload" as="image" href="images/events-banquet-banner2.jpg">
 
   <link rel="stylesheet" href="css/opulent-banquets.css">
+
+  <!-- Main Peninsula Redpine header (sits above the Opulent header) -->
+  <style>
+    .site-hdr { position: relative; z-index: 120; background: #fff; border-bottom: 1px solid #eee; font-family: 'Raleway', 'DM Sans', sans-serif; }
+    .site-hdr__bar { max-width: 1320px; margin-inline: auto; padding: 0 var(--gutter, 20px); height: 72px; display: flex; align-items: center; gap: 24px; }
+    .site-hdr__logo img { width: 130px; height: auto; }
+    .site-hdr__nav { margin-left: auto; }
+    .site-hdr__nav > ul { display: flex; align-items: center; gap: 4px; }
+    .site-hdr__nav li { position: relative; }
+    .site-hdr__nav a { display: block; padding: 10px 12px; font-size: 14px; letter-spacing: .03em; text-transform: uppercase; color: #222; }
+    .site-hdr__nav a:hover, .site-hdr__nav a[aria-current] { color: #e9b947; }
+    .site-hdr__nav .sub { position: absolute; top: 100%; left: 0; min-width: 180px; background: #fff; box-shadow: 0 8px 24px rgba(0,0,0,.12); padding: 6px 0; opacity: 0; visibility: hidden; transition: opacity .2s; }
+    .site-hdr__nav li:hover > .sub, .site-hdr__nav li:focus-within > .sub { opacity: 1; visibility: visible; }
+    .site-hdr__nav .sub a { text-transform: none; font-size: 14px; }
+    .site-hdr__touch { display: flex; align-items: center; gap: 16px; }
+    .site-hdr__phone { font-size: 16px; color: #222; white-space: nowrap; }
+    .site-hdr__book { padding: 8px 16px; background: #272727; color: #fff; border: 1px solid burlywood; text-transform: uppercase; font-size: 13px; letter-spacing: .04em; white-space: nowrap; }
+    .site-hdr__book:hover { color: #e9b947; }
+    .site-hdr__toggle { display: none; margin-left: auto; width: 44px; height: 44px; font-size: 24px; color: #222; }
+    @media (max-width: 1100px) {
+      .site-hdr__toggle { display: block; }
+      .site-hdr__nav { display: none; position: absolute; top: 100%; left: 0; right: 0; background: #fff; border-bottom: 1px solid #eee; box-shadow: 0 10px 20px rgba(0,0,0,.08); }
+      .site-hdr.is-open .site-hdr__nav { display: block; }
+      .site-hdr__nav > ul { flex-direction: column; align-items: stretch; padding: 8px var(--gutter, 20px) 16px; gap: 0; }
+      .site-hdr__nav .sub { position: static; opacity: 1; visibility: visible; box-shadow: none; padding: 0 0 0 16px; }
+      .site-hdr__touch { display: none; }
+      .site-hdr.is-open .site-hdr__touch { display: flex; flex-wrap: wrap; position: absolute; top: calc(100% + 0px); }
+    }
+    /* Opulent header now sits directly under the main header instead of floating over the page */
+    .header { position: sticky; top: 0; padding-block: 10px; background: var(--bg, #faf7f2); }
+    .hero { padding-top: clamp(24px, 4vw, 48px); }
+  </style>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500&amp;display=swap">
   <script>document.documentElement.classList.add("js");</script>
 
   <!-- Structured data. EDIT: keep in sync with the visible contact details -->
@@ -205,7 +238,46 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- ================= HEADER ================= -->
+
+  <!-- ================= MAIN SITE HEADER ================= -->
+  <div class="site-hdr" data-site-hdr>
+    <div class="site-hdr__bar">
+      <a class="site-hdr__logo" href="index.html"><img src="images/logo-dark.png" alt="Peninsula Redpine Logo" width="130" height="48"></a>
+      <button class="site-hdr__toggle" type="button" aria-expanded="false" aria-controls="site-hdr-nav" aria-label="Open site menu" data-site-toggle>&#9776;</button>
+      <nav class="site-hdr__nav" id="site-hdr-nav" aria-label="Site">
+        <ul>
+          <li><a href="luxury-hotels-in-andheri-east.html">Luxury Hotels</a></li>
+          <li><a href="bar-in-andheri-east-mumbai.html">F &amp; B</a></li>
+          <li><a href="banquet-halls-in-andheri-east.html" aria-current="page">Events/Banquet</a></li>
+          <li><a href="Media.aspx">Media</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="#" aria-haspopup="true">More</a>
+            <ul class="sub">
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="careers.html">Careers</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+      <div class="site-hdr__touch">
+        <a class="site-hdr__phone" href="tel:+912240912345">022-40912345</a>
+        <a class="site-hdr__book" href="https://secure.staah.com/common-cgi/package/packagebooking.pl?propertyId=6203" target="_blank" rel="noopener">Book your room</a>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var h = document.querySelector("[data-site-hdr]"), b = document.querySelector("[data-site-toggle]");
+      b.addEventListener("click", function () {
+        var open = h.classList.toggle("is-open");
+        b.setAttribute("aria-expanded", String(open));
+        b.setAttribute("aria-label", open ? "Close site menu" : "Open site menu");
+      });
+    })();
+  </script>
+
+  <!-- ================= OPULENT HEADER ================= -->
   <header class="header" data-header>
     <div class="header__bar">
       <a class="logo" href="#top" aria-label="Opulent by Peninsula Redpine, back to top">
