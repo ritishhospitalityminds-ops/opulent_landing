@@ -9,7 +9,7 @@
   <meta name="description" content="Opulent banquet hall in Andheri East, near Mumbai Airport, by Peninsula Redpine. Banquets, catering and entertainment for baby showers, birthdays, cocktail parties, conferences, Roka and Roce.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://peninsularedpine.in/banquet-halls-in-andheri-east.html">
-  <meta name="theme-color" content="#3C1212">
+  <meta name="theme-color" content="#110909">
   <meta name="format-detection" content="telephone=no">
 
   <meta property="og:type" content="website">
@@ -32,7 +32,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
   <link rel="preconnect" href="https://peninsularedpine.in">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600&amp;family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&amp;family=Jost:wght@300;400;500&amp;display=swap">
   <link rel="preload" as="image" href="images/events-banquet-banner2.jpg">
 
   <link rel="stylesheet" href="css/opulent-banquets.css">
@@ -69,6 +69,8 @@
     .hero { padding-top: clamp(24px, 4vw, 48px); }
   </style>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500&amp;display=swap">
+  <link rel="stylesheet" href="css/opulent-motion.css">
+  <link rel="stylesheet" href="css/opulent-premium.css">
   <script>document.documentElement.classList.add("js");</script>
 
   <!-- Structured data. EDIT: keep in sync with the visible contact details -->
@@ -485,12 +487,43 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </div>
           <a class="btn btn--light" href="#enquire">Start step one <span class="btn__icon" aria-hidden="true">→</span></a>
         </div>
-        <ol class="steps">
-          <li class="reveal"><span class="steps__n">1</span><h3>Share Requirement</h3><p>Occasion, date, guest count and location.</p></li>
-          <li class="reveal"><span class="steps__n">2</span><h3>Menu Consultation</h3><p>A menu shaped around tastes and budget.</p></li>
-          <li class="reveal"><span class="steps__n">3</span><h3>Quote</h3><p>A clear, itemised quote to review.</p></li>
-          <li class="reveal"><span class="steps__n">4</span><h3>Menu Finalisation</h3><p>Menu, quantities and service locked in.</p></li>
-          <li class="reveal"><span class="steps__n">5</span><h3>Execution</h3><p>We prepare, deliver and serve on the day.</p></li>
+        <!-- EDIT: each step has a background photo (steps__bg) and a line icon (steps__ic) -->
+        <ol class="steps" data-steps>
+          <li class="reveal">
+            <img class="steps__bg" src="images/events/board-room-seating.jpg" alt="" width="900" height="600" loading="lazy" decoding="async">
+            <span class="steps__n">1</span>
+            <span class="steps__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg></span>
+            <span class="steps__tag">The brief</span>
+            <h3>Share Requirement</h3><p>Occasion, date, guest count and location.</p>
+          </li>
+          <li class="reveal">
+            <img class="steps__bg" src="https://images.unsplash.com/photo-1742281257707-0c7f7e5ca9c6?auto=format&amp;fit=crop&amp;w=700&amp;h=900&amp;q=65" alt="" width="700" height="900" loading="lazy" decoding="async">
+            <span class="steps__n">2</span>
+            <span class="steps__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3v18M5 3v5a2 2 0 0 0 4 0V3"/><path d="M17 21V3c-2 1.2-3 4-3 7.5h3"/></svg></span>
+            <span class="steps__tag">The tasting</span>
+            <h3>Menu Consultation</h3><p>A menu shaped around tastes and budget.</p>
+          </li>
+          <li class="reveal">
+            <img class="steps__bg" src="https://images.unsplash.com/photo-1536392706976-e486e2ba97af?auto=format&amp;fit=crop&amp;w=700&amp;h=900&amp;q=65" alt="" width="700" height="900" loading="lazy" decoding="async">
+            <span class="steps__n">3</span>
+            <span class="steps__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 12h7M9 16h5"/></svg></span>
+            <span class="steps__tag">The proposal</span>
+            <h3>Quote</h3><p>A clear, itemised quote to review.</p>
+          </li>
+          <li class="reveal">
+            <img class="steps__bg" src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&amp;fit=crop&amp;w=700&amp;h=900&amp;q=65" alt="" width="700" height="900" loading="lazy" decoding="async">
+            <span class="steps__n">4</span>
+            <span class="steps__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 3h8v3H8z"/><path d="M8 4.5H5V21h14V4.5h-3M9 13.5l2 2 4-4"/></svg></span>
+            <span class="steps__tag">The sign-off</span>
+            <h3>Menu Finalisation</h3><p>Menu, quantities and service locked in.</p>
+          </li>
+          <li class="reveal">
+            <img class="steps__bg" src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&amp;fit=crop&amp;w=700&amp;h=900&amp;q=65" alt="" width="700" height="900" loading="lazy" decoding="async">
+            <span class="steps__n">5</span>
+            <span class="steps__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 18h18M5 18a7 7 0 0 1 14 0M12 11V8M10 8h4"/></svg></span>
+            <span class="steps__tag">The evening</span>
+            <h3>Execution</h3><p>We prepare, deliver and serve on the day.</p>
+          </li>
         </ol>
       </div>
     </section>
@@ -800,5 +833,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </nav>
 
   <script src="js/opulent-banquets.js" defer></script>
+  <script src="js/opulent-motion.js" defer></script>
 </body>
 </html>
